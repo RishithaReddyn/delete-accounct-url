@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - FarmWise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f7;
+            margin: 40px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #c62828;
+        }
+        h2 {
+            color: #2e7d32;
+        }
+        button {
+            background-color: #c62828;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #b71c1c;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Delete Your Account</h1>
+    <p>If you wish to delete your <strong>FarmWise</strong> account, you can request it here.</p>
+
+    <h2>What happens when you delete your account?</h2>
+    <ul>
+        <li>Your personal information will be permanently deleted</li>
+        <li>Your farm data and records will be removed</li>
+        <li>Uploaded images and history will be erased</li>
+        <li>This action cannot be undone</li>
+    </ul>
+
+    <h2>Request Account Deletion</h2>
+    <form onsubmit="handleDelete(event)">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Registered Email</label>
+        <input type="email" id="email" required>
+
+        <label for="reason">Reason (Optional)</label>
+        <textarea id="reason"></textarea>
+
+        <button type="submit">Delete My Account</button>
+    </form>
+
+    <p id="message" style="color: green; margin-top: 15px;"></p>
+
+    <h2>Need Help?</h2>
+    <p>Contact us at: <strong>[your-email@example.com]</strong></p>
+</div>
+
+<script>
+    function handleDelete(event) {
+        event.preventDefault();
+
+        // In real app, send this data to backend API
+        document.getElementById("message").innerText =
+            "Your deletion request has been submitted. We will process it within 3-5 working days.";
+    }
+</script>
+
+</body>
+</html>
